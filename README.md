@@ -1,5 +1,11 @@
 <div align="center">
-
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:101923,100:1D3445&height=180&section=header&text=MAHDI%20HEYDARI&fontSize=45&fontColor=62D6C6&fontAlignY=50&desc=FINANCE%20%7C%20BANKING%20%7C%20TECHNOLOGY&descAlignY=75&descSize=15"
+    width="100%"
+    alt="Mahdi Heydari Header"
+  />
+</div>
 # Mahdi Heydari
 
 ### Banking Management Student | Aspiring Financial Engineer
