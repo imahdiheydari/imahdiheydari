@@ -13,18 +13,20 @@
 ---
 
 ## About Me
+
 ## Professional Experience
 
-### Finovaan | Co-Founder & Vice Chairman of the Board
+### Finovaan
+**Co-Founder & Vice Chairman of the Board**
 
-Contributing to the development of a financial technology and education ecosystem focused on banking, investment, financial innovation, and professional networking.
+Contributing to the development of a financial technology and education ecosystem focused on banking, investment, and financial innovation.
 
 **Areas of Involvement:**
-- Financial technology and innovation
-- Financial education and professional development
-- Banking and investment ecosystem development
-- Financial tokenization and blockchain applications
-- Strategic partnerships and community building
+- Financial Technology (FinTech)
+- Financial Education & Knowledge Sharing
+- Banking and Investment Innovation
+- Financial Tokenization
+- Community Building & Professional Networking
 
 ---
 
