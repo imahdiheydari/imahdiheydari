@@ -21,14 +21,8 @@
 
 Contributing to the development of a financial technology and education ecosystem focused on banking, investment, and financial innovation.
 
-**Areas of Involvement:**
-- Financial Technology (FinTech)
-- Financial Education & Knowledge Sharing
-- Banking and Investment Innovation
-- Financial Tokenization
-- Community Building & Professional Networking
-
 ---
+
 
 ## Education
 
