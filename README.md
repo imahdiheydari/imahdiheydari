@@ -80,6 +80,6 @@ To develop advanced expertise in Financial Engineering and Banking, while contri
 
 GitHub: @imahdiheydari
 
-LinkedIn: Coming soon
+LinkedIn: [linkedIn](https://www.linkedin.com/in/mahdiheydarii?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 Exploring the intersection of Quantitative Finance, Banking, and Digital Financial Infrastructure.
