@@ -106,4 +106,14 @@ A Python-based application built with Streamlit for IT risk assessment, data ana
 
 </div>
 
+---
 
+## GitHub Contribution Activity
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/imahdiheydari/imahdiheydari/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
+</div>
