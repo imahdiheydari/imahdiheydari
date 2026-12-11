@@ -1,11 +1,7 @@
 <div align="center">
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:101923,100:1D3445&height=180&section=header&text=MAHDI%20HEYDARI&fontSize=45&fontColor=62D6C6&fontAlignY=50&desc=FINANCE%20%7C%20BANKING%20%7C%20TECHNOLOGY&descAlignY=75&descSize=15"
-    width="100%"
-    alt="Mahdi Heydari Header"
-  />
-</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101923,100:1D3445&height=180&section=header&text=MAHDI%20HEYDARI&fontSize=45&fontColor=62D6C6&fontAlignY=50&desc=FINANCE%20%7C%20BANKING%20%7C%20TECHNOLOGY&descAlignY=75&descSize=15" width="100%" alt="Mahdi Heydari Header" />
+
 # Mahdi Heydari
 
 ### Banking Management Student | Aspiring Financial Engineer
@@ -18,9 +14,9 @@
 
 ## About Me
 
-I am a Banking Management student at the **University of Tehran**, interested in the intersection of finance, technology, and financial innovation.
+I am a Banking Management student at the University of Tehran, interested in the intersection of finance, technology, and financial innovation.
 
-My academic and professional interests focus on **Financial Engineering, Quantitative Finance, Banking, and Capital Markets**.
+My academic and professional interests focus on Financial Engineering, Quantitative Finance, Banking, and Capital Markets.
 
 I am continuously developing my analytical and technical skills to better understand financial systems and contribute to the evolution of modern financial infrastructure.
 
@@ -29,6 +25,7 @@ I am continuously developing my analytical and technical skills to better unders
 ## Areas of Interest
 
 ### Financial Engineering & Banking
+
 - Quantitative Finance
 - Financial Mathematics
 - Investment & Portfolio Management
@@ -37,6 +34,7 @@ I am continuously developing my analytical and technical skills to better unders
 - Banking & Capital Markets
 
 ### Financial Tokenization & Digital Finance
+
 - Real-World Asset (RWA) Tokenization
 - Tokenized Deposits
 - Tokenized Securities
@@ -52,7 +50,7 @@ I am continuously developing my analytical and technical skills to better unders
 
 <img src="https://skillicons.dev/icons?i=python,solidity,git,github" />
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Microsoft_Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-Financial_Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -81,28 +79,15 @@ A Python-based application built with Streamlit for IT risk assessment, data ana
 - Exploring the applications of blockchain and tokenization in banking and capital markets.
 - Learning about modern financial infrastructure and digital assets.
 
-------
+---
 
 ## GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=imahdiheydari&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-stats-extended.vercel.app/api?username=imahdiheydari&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=imahdiheydari&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-
-</div>
----
-
-<div align="center">
-
----
-
-</div>
-
-### Building at the intersection of Finance & Technology.
-
-**Financial Engineering | Banking | Financial Tokenization**
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=imahdiheydari&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
 
 </div>
 
@@ -111,9 +96,17 @@ A Python-based application built with Streamlit for IT risk assessment, data ana
 ## GitHub Contribution Activity
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/imahdiheydari/imahdiheydari/output/github-contribution-grid-snake.svg"
-    width="100%"
-    alt="GitHub Contribution Snake"
-  />
+
+<img src="https://raw.githubusercontent.com/imahdiheydari/imahdiheydari/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Building at the intersection of Finance & Technology.
+
+**Financial Engineering | Banking | Financial Tokenization**
+
 </div>
