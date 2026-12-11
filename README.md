@@ -81,24 +81,29 @@ A Python-based application built with Streamlit for IT risk assessment, data ana
 - Exploring the applications of blockchain and tokenization in banking and capital markets.
 - Learning about modern financial infrastructure and digital assets.
 
----
+------
 
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=imahdiheydari&show_icons=true&theme=transparent&hide_border=true&title_color=62D6C6&icon_color=62D6C6" />
+<img src="https://github-stats-extended.vercel.app/api?username=imahdiheydari&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imahdiheydari&layout=compact&theme=transparent&hide_border=true&title_color=62D6C6" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=imahdiheydari&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 
 </div>
-
 ---
 
 <div align="center">
+
+---
+
+</div>
 
 ### Building at the intersection of Finance & Technology.
 
 **Financial Engineering | Banking | Financial Tokenization**
 
 </div>
+
+
