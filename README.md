@@ -65,17 +65,33 @@ Contributing to the development of a financial technology and education ecosyste
 
 ## Technical Skills & Tools
 
-<div align="center">
+---
 
-<img src="https://skillicons.dev/icons?i=python,solidity,git,github" />
+## Technical Skills & Tools
 
-<br/><br/>
+### Programming & Development
 
-<img src="https://img.shields.io/badge/Microsoft_Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-Financial_Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Solidity-Learning-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,solidity,git,github" />
 </div>
+
+### Data Analysis & Financial Tools
+
+<div align="left">
+  <img src="https://img.shields.io/badge/Python-Financial%20Data%20Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/SPSS-Data%20Analysis-052FAD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Power%20BI-Learning-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</div>
+
+### Areas of Technical Interest
+
+- Financial Data Analysis
+- Quantitative Analysis with Python
+- Financial Modeling
+- Data Visualization
+- Blockchain Development
+- Smart Contracts with Solidity
 
 ---
 
