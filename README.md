@@ -13,12 +13,18 @@
 ---
 
 ## About Me
+## Professional Experience
 
-I am a Banking Management student at the University of Tehran, interested in the intersection of finance, technology, and financial innovation.
+### Finovaan | Co-Founder & Vice Chairman of the Board
 
-My academic and professional interests focus on Financial Engineering, Quantitative Finance, Banking, and Capital Markets.
+Contributing to the development of a financial technology and education ecosystem focused on banking, investment, financial innovation, and professional networking.
 
-I am continuously developing my analytical and technical skills to better understand financial systems and contribute to the evolution of modern financial infrastructure.
+**Areas of Involvement:**
+- Financial technology and innovation
+- Financial education and professional development
+- Banking and investment ecosystem development
+- Financial tokenization and blockchain applications
+- Strategic partnerships and community building
 
 ---
 
