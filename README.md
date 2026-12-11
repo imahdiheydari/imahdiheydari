@@ -65,10 +65,6 @@ Contributing to the development of a financial technology and education ecosyste
 
 ## Technical Skills & Tools
 
----
-
-## Technical Skills & Tools
-
 ### Programming & Development
 
 <div align="left">
@@ -95,15 +91,26 @@ Contributing to the development of a financial technology and education ecosyste
 
 ---
 
-## Featured Project
+## Featured Projects
 
-### IT Risk Analysis Dashboard
+### 1. IT Risk Analysis Dashboard
 
-A Python-based application built with Streamlit for IT risk assessment, data analysis, and reporting.
+A Python-based dashboard designed for IT risk assessment, data analysis, and visualization.
 
-**Technologies:** Python, Streamlit, Pandas, Matplotlib, SQLite
+**Key Technologies:**
+- Python
+- Streamlit
+- Pandas
+- Matplotlib
+- SQLite
 
-[View Project](https://github.com/imahdiheydari/it-risk-dashboard)
+**Project Focus:**
+- IT Risk Assessment
+- Risk Data Visualization
+- Analytical Reporting
+- Data-Driven Decision Making
+
+[Explore Repository](https://github.com/imahdiheydari/it-risk-dashboard)
 
 ---
 
