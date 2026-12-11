@@ -28,6 +28,19 @@ Contributing to the development of a financial technology and education ecosyste
 
 ---
 
+## Education
+
+### University of Tehran
+
+**B.Sc. in Banking Management**
+
+- Field of Study: Banking Management
+- Academic Interests: Financial Engineering, Quantitative Finance, Banking and Capital Markets
+- Current Focus: Financial Mathematics, Investment Analysis, Tokenization and Financial Data Analysis
+
+---
+
+
 ## Areas of Interest
 
 ### Financial Engineering & Banking
