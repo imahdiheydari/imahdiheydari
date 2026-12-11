@@ -1,85 +1,98 @@
-Mahdi Heydari
+<div align="center">
 
-Banking Management Student | Aspiring Financial Engineer
+# Mahdi Heydari
 
-I am a Banking Management student at the University of Tehran, focused on building a strong academic and technical foundation in Financial Engineering, Quantitative Finance, and modern banking.
+### Banking Management Student | Aspiring Financial Engineer
 
-My interests lie at the intersection of financial theory, quantitative analysis, banking systems, and emerging financial technologies.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=62D6C6&center=true&vCenter=true&width=650&lines=Financial+Engineering+%26+Quantitative+Finance;Banking+%26+Capital+Markets;Financial+Tokenization+%26+Digital+Finance" alt="Typing SVG" />
 
-🎯 Areas of Focus
+</div>
 
-01. Financial Engineering & Banking
+---
 
-Quantitative Finance
+## About Me
 
-Financial Mathematics
+I am a Banking Management student at the **University of Tehran**, interested in the intersection of finance, technology, and financial innovation.
 
-Investment & Portfolio Management
+My academic and professional interests focus on **Financial Engineering, Quantitative Finance, Banking, and Capital Markets**.
 
-Financial Risk Management
+I am continuously developing my analytical and technical skills to better understand financial systems and contribute to the evolution of modern financial infrastructure.
 
-Financial Modeling & Valuation
+---
 
-Banking & Financial Markets
+## Areas of Interest
 
-Financial Econometrics
+### Financial Engineering & Banking
+- Quantitative Finance
+- Financial Mathematics
+- Investment & Portfolio Management
+- Financial Risk Management
+- Financial Modeling
+- Banking & Capital Markets
 
-02. Financial Tokenization & Digital Finance
+### Financial Tokenization & Digital Finance
+- Real-World Asset (RWA) Tokenization
+- Tokenized Deposits
+- Tokenized Securities
+- Blockchain Applications in Banking
+- Digital Financial Infrastructure
+- Smart Contracts for Financial Applications
 
-Real-World Asset (RWA) Tokenization
+---
 
-Tokenized Deposits
+## Technical Skills & Tools
 
-Tokenized Securities
+<div align="center">
 
-Blockchain Applications in Banking
+<img src="https://skillicons.dev/icons?i=python,solidity,git,github" />
 
-Digital Securities Infrastructure
+<br/>
 
-Smart Contracts for Financial Applications
+<img src="https://img.shields.io/badge/Microsoft_Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-Financial_Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Solidity-Learning-363636?style=for-the-badge&logo=solidity&logoColor=white" />
 
-Tokenization in Capital Markets
+</div>
 
-💻 Technical Interests
+---
 
-Python
+## Featured Project
 
-Financial Data Analysis
+### IT Risk Analysis Dashboard
 
-Microsoft Excel
+A Python-based application built with Streamlit for IT risk assessment, data analysis, and reporting.
 
-Solidity
+**Technologies:** Python, Streamlit, Pandas, Matplotlib, SQLite
 
-Blockchain Technology
+[View Project](https://github.com/imahdiheydari/it-risk-dashboard)
 
-Smart Contracts
+---
 
-🔬 Research & Projects
+## Current Focus
 
-I use this GitHub profile to document my academic development, explore financial technologies, and build practical projects.
+- Strengthening my foundations in Financial Engineering.
+- Developing Python skills for financial and quantitative analysis.
+- Exploring the applications of blockchain and tokenization in banking and capital markets.
+- Learning about modern financial infrastructure and digital assets.
 
-My current interests include:
+---
 
-Quantitative approaches to investment and portfolio management.
+## GitHub Statistics
 
-Financial risk measurement and modeling.
+<div align="center">
 
-Data-driven analysis of financial markets.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=imahdiheydari&show_icons=true&theme=transparent&hide_border=true&title_color=62D6C6&icon_color=62D6C6" />
 
-Blockchain-based financial infrastructure.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imahdiheydari&layout=compact&theme=transparent&hide_border=true&title_color=62D6C6" />
 
-Tokenization of deposits and securities.
+</div>
 
-Integration of traditional banking with digital financial systems.
+---
 
-🚀 Long-Term Vision
+<div align="center">
 
-To develop advanced expertise in Financial Engineering and Banking, while contributing to research and innovation in tokenized financial assets and next-generation capital market infrastructure.
+### Building at the intersection of Finance & Technology.
 
-🤝 Connect
+**Financial Engineering | Banking | Financial Tokenization**
 
-GitHub: @imahdiheydari
-
-LinkedIn: [linkedIn](https://www.linkedin.com/in/mahdiheydarii?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
-Exploring the intersection of Quantitative Finance, Banking, and Digital Financial Infrastructure.
+</div>
