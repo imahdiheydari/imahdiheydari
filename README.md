@@ -35,7 +35,29 @@ Contributing to the development of a financial technology and education ecosyste
 - Current Focus: Financial Mathematics, Investment Analysis, Tokenization and Financial Data Analysis
 
 ---
+---
 
+## Current Learning & Research
+
+### Financial Engineering & Quantitative Finance
+- Financial Mathematics
+- Portfolio Optimization
+- Investment Analysis
+- Financial Risk Modeling
+- Quantitative Methods in Finance
+
+### Banking & Capital Markets
+- Modern Banking Infrastructure
+- Digital Banking
+- Financial Markets & Institutions
+- Banking Innovation
+
+### Financial Tokenization
+- Tokenized Deposits
+- Tokenized Securities
+- Real-World Asset (RWA) Tokenization
+- Blockchain Applications in Financial Services
+- Smart Contracts for Financial Applications
 
 ## Areas of Interest
 
