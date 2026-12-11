@@ -167,6 +167,35 @@ A Python-based dashboard designed for IT risk assessment, data analysis, and vis
 
 ### Building at the intersection of Finance & Technology.
 
+---
+
+<h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahdiheydarii" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://t.me/mahdiheydariam" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+
+  <a href="mailto:mahdiheydari8304@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=62D6C6&center=true&vCenter=true&width=600&lines=Let's+Connect;Finance+%26+Technology;Building+the+Future+of+Finance"
+    alt="Animated Text"
+  />
+</p>
+
+---
+
 **Financial Engineering | Banking | Financial Tokenization**
 
 </div>
